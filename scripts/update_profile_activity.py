@@ -13,13 +13,13 @@ END = "<!--END_SECTION:activity-->"
 
 def escape_markdown(value: str) -> str:
     return (
-        value.replace("\\", "\\\\")
-        .replace("[", "\\[")
-        .replace("]", "\\]")
-        .replace("(", "\\(")
-        .replace(")", "\\)")
-        .replace("*", "\\*")
-        .replace(chr(96), "\\\`")
+        value.replace("\", "\\")
+        .replace("[", "\[")
+        .replace("]", "\]")
+        .replace("(", "\(")
+        .replace(")", "\)")
+        .replace("*", "\*")
+        .replace(chr(96), "\`")
     )
 
 
@@ -51,8 +51,10 @@ def format_event(event: dict) -> str | None:
 
     if event_type == "PushEvent":
         count = len(payload.get("commits") or [])
-        noun = "commit" if count == 1 else "commits"
-        return f"{prefix}pushed {count} {noun} to [{repository_label}]({repository_url})"
+        if count:
+            noun = "commit" if count == 1 else "commits"
+            return f"{prefix}pushed {count} {noun} to [{repository_label}]({repository_url})"
+        return f"{prefix}pushed updates to [{repository_label}]({repository_url})"
 
     if event_type == "CreateEvent":
         ref_type = payload.get("ref_type", "content")
