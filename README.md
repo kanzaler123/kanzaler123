@@ -10,81 +10,56 @@
   <a href="https://github.com/kanzaler123?tab=repositories">REPOSITORIES</a>
 </p>
 
-<br>
+<hr>
 
-<table border="0" cellpadding="12" cellspacing="0" width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <strong>01 / SYSTEMS</strong><br>
-      <sub>GPU architecture, Triton kernels, operator selection, caching.</sub>
-    </td>
-    <td width="50%" valign="top">
-      <strong>02 / SIMULATION</strong><br>
-      <sub>Artificial markets, discrete-event systems, and auditable experiments.</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>03 / TOOLS</strong><br>
-      <sub>Small products that turn complicated workflows into something usable.</sub>
-    </td>
-    <td width="50%" valign="top">
-      <strong>04 / METHOD</strong><br>
-      <sub>Measure first. Keep the experiment reproducible. Show the receipts.</sub>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <code>01 / SYSTEMS</code>
+  &nbsp; <code>02 / SIMULATION</code>
+  &nbsp; <code>03 / TOOLS</code>
+  &nbsp; <code>04 / METHOD</code>
+</p>
+
+<p align="center">
+  <sub>GPU architecture · Triton kernels · artificial markets · discrete-event systems · useful interfaces</sub>
+</p>
 
 <p align="center">
   <strong>Make the kernel faster.<br>Make the market harder to fool.<br>Make the workflow safer to change.</strong>
 </p>
 
-<h3>Selected work</h3>
+### Selected work
 
-<table border="0" cellpadding="10" cellspacing="0" width="100%">
-  <tr>
-    <td width="8%" valign="top"><strong>01</strong></td>
-    <td valign="top">
-      <a href="https://github.com/kanzaler123/financial-ABM"><strong>financial-ABM</strong></a><br>
-      <sub>An auditable multi-agent artificial financial market for studying ESG transition, disclosure, and greenwashing.</sub>
-    </td>
-    <td valign="top"><code>research</code></td>
-  </tr>
-  <tr>
-    <td valign="top"><strong>02</strong></td>
-    <td valign="top">
-      <a href="https://github.com/kanzaler123/DLBlas"><strong>DLBlas</strong></a><br>
-      <sub>A Triton-based operator library that searches for better kernels, chooses them for the input, and remembers what worked.</sub>
-    </td>
-    <td valign="top"><code>systems</code></td>
-  </tr>
-  <tr>
-    <td valign="top"><strong>03</strong></td>
-    <td valign="top">
-      <a href="https://github.com/kanzaler123/ghost-rehearsal"><strong>Ghost Rehearsal</strong></a><br>
-      <sub>A browser-based discrete-event simulation workbench for comparing event plans and following the same guest across two futures.</sub>
-    </td>
-    <td valign="top"><code>simulation</code></td>
-  </tr>
-  <tr>
-    <td valign="top"><strong>04</strong></td>
-    <td valign="top">
-      <a href="https://github.com/kanzaler123/QueueLab"><strong>QueueLab</strong></a><br>
-      <sub>An Atlassian Forge app for checking Jira Service Management queue changes before they silently drop tickets.</sub>
-    </td>
-    <td valign="top"><code>product</code></td>
-  </tr>
-  <tr>
-    <td valign="top"><strong>05</strong></td>
-    <td valign="top">
-      <a href="https://github.com/kanzaler123/AI-fundamentals"><strong>AI-fundamentals</strong></a><br>
-      <sub>A working notebook for AI infrastructure, from GPU architecture and CUDA to LLM systems, distributed computing, and optimization.</sub>
-    </td>
-    <td valign="top"><code>learning</code></td>
-  </tr>
-</table>
+<p>
+  <strong>01 — <a href="https://github.com/kanzaler123/financial-ABM">financial-ABM</a></strong><br>
+  <sub>An auditable multi-agent artificial financial market for studying ESG transition, disclosure, and greenwashing.</sub><br>
+  <code>research</code> <code>Python</code> <code>artificial market</code>
+</p>
 
-<h3>A few things I believe</h3>
+<p>
+  <strong>02 — <a href="https://github.com/kanzaler123/DLBlas">DLBlas</a></strong><br>
+  <sub>A Triton-based operator library that searches for better kernels, chooses them for the input, and remembers what worked.</sub><br>
+  <code>systems</code> <code>Triton</code> <code>performance</code>
+</p>
+
+<p>
+  <strong>03 — <a href="https://github.com/kanzaler123/ghost-rehearsal">Ghost Rehearsal</a></strong><br>
+  <sub>A browser-based discrete-event simulation workbench for comparing event plans and following the same guest across two futures.</sub><br>
+  <code>simulation</code> <code>TypeScript</code> <a href="https://kanzaler123.github.io/ghost-rehearsal/">Try the live workbench</a>
+</p>
+
+<p>
+  <strong>04 — <a href="https://github.com/kanzaler123/QueueLab">QueueLab</a></strong><br>
+  <sub>An Atlassian Forge app for checking Jira Service Management queue changes before they silently drop tickets.</sub><br>
+  <code>product</code> <code>Atlassian Forge</code> <code>verification</code>
+</p>
+
+<p>
+  <strong>05 — <a href="https://github.com/kanzaler123/AI-fundamentals">AI-fundamentals</a></strong><br>
+  <sub>A working notebook for AI infrastructure, from GPU architecture and CUDA to LLM systems, distributed computing, and optimization.</sub><br>
+  <code>learning</code> <code>AI infrastructure</code> <code>systems</code>
+</p>
+
+### A few things I believe
 
 <p>
   <strong>Evidence beats hype.</strong><br>
@@ -103,5 +78,3 @@
 <p align="center">
   <sub>🌌 Somewhere between a kernel trace and a market simulation.</sub>
 </p>
-
-
