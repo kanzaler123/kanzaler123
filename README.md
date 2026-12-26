@@ -1,17 +1,17 @@
 <a id="top"></a>
 <p align="center">
   <a href="https://kanzaler123.github.io" title="Open personal portfolio">
-    <img src="assets/starfield.svg" alt="Kanzaler — build, measure, repeat" width="100%">
+    <img src="https://raw.githubusercontent.com/kanzaler123/kanzaler123/main/assets/starfield.svg?v=2" alt="Kanzaler — build, measure, repeat" width="100%">
   </a>
 </p>
 
 <p align="center">
   <strong>AI systems · Operator performance · Simulation</strong><br><br>
-  <a href="#selected-work">Selected work ↓</a>
+  <a href="#user-content-selected-work">Selected work ↓</a>
   &nbsp;·&nbsp;
-  <a href="#live-activity">Live activity ↓</a>
+  <a href="#user-content-live-activity">Live activity ↓</a>
   &nbsp;·&nbsp;
-  <a href="#focus--method">Focus &amp; method ↓</a>
+  <a href="#user-content-focus-method">Focus &amp; method ↓</a>
   &nbsp;·&nbsp;
   <a href="https://kanzaler123.github.io">Portfolio ↗</a>
   &nbsp;·&nbsp;
@@ -20,6 +20,7 @@
 
 ---
 
+<a id="selected-work"></a>
 ### Selected work
 
 - **01 — [financial-ABM](https://github.com/kanzaler123/financial-ABM)** · [Live policy desk ↗](https://kanzaler123.github.io/financial-ABM/)<br>
@@ -59,6 +60,7 @@
 
 </details>
 
+<a id="live-activity"></a>
 ### Live activity
 
 <sub>Automatically refreshed daily from public GitHub activity — highlights across recent repositories, with the full feed expandable below.</sub>
@@ -84,6 +86,7 @@
 </details>
 <!--END_SECTION:activity-->
 
+<a id="focus-method"></a>
 ### Focus & method
 
 > **Make the kernel faster. Make the market harder to fool. Make the workflow safer to change.**
@@ -96,5 +99,5 @@
 ---
 
 <p align="center">
-  <sub>🌌 Somewhere between a kernel trace and a market simulation. &nbsp;·&nbsp; <a href="#top">Back to top ↑</a></sub>
+  <sub>🌌 Somewhere between a kernel trace and a market simulation. &nbsp;·&nbsp; <a href="#user-content-top">Back to top ↑</a></sub>
 </p>
