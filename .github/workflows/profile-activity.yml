@@ -32,4 +32,7 @@ jobs:
             git add README.md assets
             git commit -m "Update profile visuals and activity"
             git push
+            for f in assets/*.svg; do
+              curl -fsS "https://purge.jsdelivr.net/gh/${GITHUB_REPOSITORY}@main/${f}" >/dev/null || true
+            done
           fi

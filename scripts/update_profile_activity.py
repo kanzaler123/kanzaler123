@@ -12,7 +12,7 @@ from xml.sax.saxutils import escape as xml_escape
 
 USERNAME = "kanzaler123"
 REPO_NAME = f"{USERNAME}/{USERNAME}"
-RAW_BASE = f"https://raw.githubusercontent.com/{REPO_NAME}/main/assets"
+RAW_BASE = f"https://cdn.jsdelivr.net/gh/{REPO_NAME}@main/assets"
 ASSETS_DIR = Path("assets")
 README_PATH = Path("README.md")
 
@@ -590,12 +590,12 @@ def render_hero_svg(mode: str, total_contribs: int, last30_contribs: int, latest
     <rect x="1" y="1" width="1198" height="254" rx="18" fill="url(#glowWarm)"/>
     {star_groups}
     <g fill="none" stroke="url(#traceGrad)" stroke-width="1.2">
-      <path d="M 480 264 C 660 148, 820 228, 980 124 S 1140 34, 1230 56" opacity="{trace_opacity}"/>
-      <path d="M 520 282 C 700 176, 855 246, 1010 148 S 1160 62, 1240 82" opacity="0.28"/>
-      <path d="M 440 246 C 630 124, 790 206, 955 102 S 1120 12, 1220 36" opacity="0.22"/>
+      <path d="M 480 264 C 660 154, 820 232, 980 136 S 1140 68, 1230 82" opacity="{trace_opacity}"/>
+      <path d="M 520 282 C 700 182, 855 250, 1010 158 S 1160 94, 1240 108" opacity="0.28"/>
+      <path d="M 440 246 C 630 134, 790 212, 955 116 S 1120 50, 1220 64" opacity="0.22"/>
     </g>
     <path class="signalPulse" fill="none" stroke="{pulse_stroke}" stroke-width="2" stroke-linecap="round"
-          d="M 480 264 C 660 148, 820 228, 980 124 S 1140 34, 1230 56"/>
+          d="M 480 264 C 660 154, 820 232, 980 136 S 1140 68, 1230 82"/>
 
     <!-- Top Live Status Pill -->
     <rect x="46" y="28" width="{status_w}" height="28" rx="14" fill="{t['live_bg']}" stroke="{t['live_border']}" stroke-width="1"/>
@@ -727,12 +727,12 @@ def render_project_card_svg(mode: str, project: dict, repo_meta: dict | None) ->
     <rect x="1" y="1" width="578" height="164" rx="16" fill="url(#cglow)"/>
     <rect x="1" y="20" width="3.5" height="126" rx="1.75" fill="{accent}"/>
 
-    <text x="28" y="40" fill="{t['ink_muted']}" font-family="{MONO_FONT}" font-size="13" font-weight="700">{project['id']}</text>
-    <text x="56" y="41" fill="{t['ink']}" font-family="{SANS_FONT}" font-size="19.5" font-weight="700" letter-spacing="-0.2">{xml_escape(project['title'])}</text>
+    <text x="28" y="41" fill="{t['ink_muted']}" font-family="{MONO_FONT}" font-size="13.5" font-weight="700">{project['id']}</text>
+    <text x="58" y="42" fill="{t['ink']}" font-family="{SANS_FONT}" font-size="21" font-weight="700" letter-spacing="-0.2">{xml_escape(project['title'])}</text>
     {badge_svg}
 
-    <text x="28" y="76" fill="{t['ink_soft']}" font-family="{SANS_FONT}" font-size="13.5" font-weight="400">{xml_escape(project['line1'])}</text>
-    <text x="28" y="98" fill="{t['ink_soft']}" font-family="{SANS_FONT}" font-size="13.5" font-weight="400">{xml_escape(project['line2'])}</text>
+    <text x="28" y="77" fill="{t['ink_soft']}" font-family="{SANS_FONT}" font-size="14.5" font-weight="400">{xml_escape(project['line1'])}</text>
+    <text x="28" y="99" fill="{t['ink_soft']}" font-family="{SANS_FONT}" font-size="14.5" font-weight="400">{xml_escape(project['line2'])}</text>
 
     <line x1="28" y1="115" x2="552" y2="115" stroke="{t['divider']}" stroke-width="1"/>
     {''.join(bottom_parts)}
@@ -955,17 +955,27 @@ def write_svg(filename: str, content: str) -> str:
     return hashlib.sha256(content.encode("utf-8")).hexdigest()[:8]
 
 
-def picture_tag(base: str, hashes: dict[str, str], alt: str, width: str | None = None) -> str:
+def picture_tag(
+    base: str,
+    hashes: dict[str, str],
+    alt: str,
+    width: str | None = None,
+    height: str | None = None,
+) -> str:
     dark_file = f"{base}-dark.svg"
     light_file = f"{base}-light.svg"
     dark_url = f"{RAW_BASE}/{dark_file}?v={hashes[dark_file]}"
     light_url = f"{RAW_BASE}/{light_file}?v={hashes[light_file]}"
-    width_attr = f' width="{width}"' if width else ""
+    attrs = ""
+    if width:
+        attrs += f' width="{width}"'
+    if height:
+        attrs += f' height="{height}"'
     return (
         "<picture>"
         f'<source media="(prefers-color-scheme: dark)" srcset="{dark_url}">'
         f'<source media="(prefers-color-scheme: light)" srcset="{light_url}">'
-        f'<img alt="{xml_escape(alt)}" src="{light_url}"{width_attr}>'
+        f'<img alt="{xml_escape(alt)}" src="{light_url}"{attrs}>'
         "</picture>"
     )
 
@@ -977,10 +987,10 @@ def build_readme(hashes: dict[str, str], chronological_events: list[dict]) -> st
         links_md = "- No public activity in the latest window."
 
     hero = picture_tag("hero", hashes, "Kanzaler — Make hard systems easier to see", width="100%")
-    btn_portfolio = picture_tag("btn-portfolio", hashes, "Portfolio")
-    btn_repos = picture_tag("btn-repos", hashes, "Repositories")
-    btn_policy = picture_tag("btn-policy", hashes, "Live Policy Desk")
-    btn_simulators = picture_tag("btn-simulators", hashes, "26 AI Simulators")
+    btn_portfolio = picture_tag("btn-portfolio", hashes, "Portfolio", height="26")
+    btn_repos = picture_tag("btn-repos", hashes, "Repositories", height="26")
+    btn_policy = picture_tag("btn-policy", hashes, "Live Policy Desk", height="26")
+    btn_simulators = picture_tag("btn-simulators", hashes, "26 AI Simulators", height="26")
 
     card_rows: list[str] = []
     for i in range(0, len(FEATURED_PROJECTS), 2):
