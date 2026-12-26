@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 308" width="1200" height="308" role="img" aria-labelledby="dash-title dash-desc">
+  <title id="dash-title">Kanzaler — Live Activity &amp; Realtime Telemetry</title>
+  <desc id="dash-desc">Recent GitHub public activity timeline alongside 30-day contribution wave and repository stack distribution.</desc>
+  <defs>
+    <linearGradient id="dbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070b26"/>
+      <stop offset="100%" stop-color="#0c123c"/>
+    </linearGradient>
+    <linearGradient id="sparkStroke" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#5c82ff"/>
+      <stop offset="65%" stop-color="#927dff"/>
+      <stop offset="100%" stop-color="#ffd1bd"/>
+    </linearGradient>
+    <linearGradient id="sparkFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#927dff" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#5c82ff" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="dclip">
+      <rect x="1" y="1" width="1198" height="306" rx="18"/>
+    </clipPath>
+    <clipPath id="barClip">
+      <rect x="762" y="250" width="398" height="10" rx="5"/>
+    </clipPath>
+    <style>
+      .pulseDot { animation: dPulse 2.4s ease-in-out infinite; }
+      @keyframes dPulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .pulseDot { animation: none; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#dclip)">
+    <rect x="1" y="1" width="1198" height="306" rx="18" fill="url(#dbg)"/>
+    <line x1="734" y1="24" x2="734" y2="284" stroke="#1d265e" stroke-width="1"/>
+
+    <!-- Left Header -->
+    <circle class="pulseDot" cx="44" cy="36" r="4.2" fill="#34d399"/>
+    <text x="58" y="40" fill="#f4f4ff" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.8">LIVE ACTIVITY STREAM</text>
+    <text x="704" y="40" text-anchor="end" fill="#7d87c2" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="0.8">AUTO-SYNCED DAILY</text>
+    <line x1="36" y1="54" x2="706" y2="54" stroke="#1d265e" stroke-width="1"/>
+
+    <line x1="44" y1="84" x2="44" y2="268" stroke="#1d265e" stroke-width="1.5"/>
+    <circle cx="44" cy="84" r="4.5" fill="#ffd7a8"/>
+    <rect x="60" y="73" width="66" height="22" rx="11" fill="#2f2112" stroke="#784c1b" stroke-width="0.9"/>
+    <text x="93" y="87.5" text-anchor="middle" fill="#ffd7a8" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="0.5">STAR</text>
+    <text x="140" y="88" fill="#f4f4ff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500">Starred future-agi/omega</text>
+    <text x="704" y="88" text-anchor="end" fill="#7d87c2" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="500">Dec 22</text>
+    <circle cx="44" cy="130" r="4.5" fill="#d8c8ff"/>
+    <rect x="60" y="119" width="66" height="22" rx="11" fill="#27174d" stroke="#5b3bc4" stroke-width="0.9"/>
+    <text x="93" y="133.5" text-anchor="middle" fill="#d8c8ff" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="0.5">RELEASE</text>
+    <text x="140" y="134" fill="#f4f4ff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500">Released False Balance 1.3 · Can sorting change who…</text>
+    <text x="704" y="134" text-anchor="end" fill="#7d87c2" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="500">Dec 21</text>
+    <circle cx="44" cy="176" r="4.5" fill="#ffd7a8"/>
+    <rect x="60" y="165" width="66" height="22" rx="11" fill="#2f2112" stroke="#784c1b" stroke-width="0.9"/>
+    <text x="93" y="179.5" text-anchor="middle" fill="#ffd7a8" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="0.5">STAR</text>
+    <text x="140" y="180" fill="#f4f4ff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500">Starred the-shop/mitnc</text>
+    <text x="704" y="180" text-anchor="end" fill="#7d87c2" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="500">Dec 20</text>
+    <circle cx="44" cy="222" r="4.5" fill="#f0abfc"/>
+    <rect x="60" y="211" width="66" height="22" rx="11" fill="#2d1633" stroke="#782b88" stroke-width="0.9"/>
+    <text x="93" y="225.5" text-anchor="middle" fill="#f0abfc" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="0.5">COMMENT</text>
+    <text x="140" y="226" fill="#f4f4ff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500">openvinotoolkit/openvino: [CPU] StatefulSDPAFusion…</text>
+    <text x="704" y="226" text-anchor="end" fill="#7d87c2" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="500">Dec 18</text>
+    <circle cx="44" cy="268" r="4.5" fill="#93c5fd"/>
+    <rect x="60" y="257" width="66" height="22" rx="11" fill="#10264a" stroke="#2659ad" stroke-width="0.9"/>
+    <text x="93" y="271.5" text-anchor="middle" fill="#93c5fd" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="0.5">PUSH</text>
+    <text x="140" y="272" fill="#f4f4ff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500">Pushed updates to QueueLab</text>
+    <text x="704" y="272" text-anchor="end" fill="#7d87c2" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="500">Dec 17</text>
+
+    <!-- Right Header -->
+    <text x="762" y="40" fill="#f4f4ff" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.8">REALTIME TELEMETRY</text>
+    <text x="1160" y="40" text-anchor="end" fill="#7d87c2" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="0.8">30D PULSE</text>
+
+    
+    <rect x="762" y="58" width="126" height="64" rx="12" fill="#0e1545" stroke="#1d265e" stroke-width="1"/>
+    <text x="776" y="90" fill="#f4f4ff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700">646</text>
+    <circle cx="870" cy="76" r="3.5" fill="#5c82ff"/>
+    <text x="776" y="110" fill="#7d87c2" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="0.8">1Y CONTRIBS</text>
+    <rect x="898" y="58" width="126" height="64" rx="12" fill="#0e1545" stroke="#1d265e" stroke-width="1"/>
+    <text x="912" y="90" fill="#f4f4ff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700">110</text>
+    <circle cx="1006" cy="76" r="3.5" fill="#927dff"/>
+    <text x="912" y="110" fill="#7d87c2" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="0.8">LAST 30 DAYS</text>
+    <rect x="1034" y="58" width="126" height="64" rx="12" fill="#0e1545" stroke="#1d265e" stroke-width="1"/>
+    <text x="1048" y="90" fill="#f4f4ff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700">57d</text>
+    <circle cx="1142" cy="76" r="3.5" fill="#ffd1bd"/>
+    <text x="1048" y="110" fill="#7d87c2" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="0.8">ACTIVE DAYS</text>
+
+    <!-- 30-day Sparkline Card -->
+    <rect x="762" y="136" width="398" height="84" rx="12" fill="#0e1545" stroke="#1d265e" stroke-width="1"/>
+    <text x="776" y="154" fill="#7d87c2" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="0.9">30-DAY ACTIVITY WAVE</text>
+    <text x="1146" y="154" text-anchor="end" fill="#b8bfe9" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5" font-weight="600">Peak 34/day</text>
+    <path d="M 774.0 202.9 C 780.4 202.9, 780.4 200.6, 786.9 200.6 C 793.3 200.6, 793.3 202.9, 799.8 202.9 C 806.2 202.9, 806.2 204.0, 812.7 204.0 C 819.1 204.0, 819.1 196.2, 825.6 196.2 C 832.0 196.2, 832.0 201.8, 838.5 201.8 C 844.9 201.8, 844.9 201.8, 851.4 201.8 C 857.8 201.8, 857.8 200.6, 864.3 200.6 C 870.7 200.6, 870.7 202.9, 877.2 202.9 C 883.6 202.9, 883.6 204.0, 890.1 204.0 C 896.5 204.0, 896.5 204.0, 903.0 204.0 C 909.4 204.0, 909.4 204.0, 915.9 204.0 C 922.3 204.0, 922.3 204.0, 928.8 204.0 C 935.2 204.0, 935.2 204.0, 941.7 204.0 C 948.1 204.0, 948.1 204.0, 954.6 204.0 C 961.0 204.0, 961.0 204.0, 967.4 204.0 C 973.9 204.0, 973.9 166.0, 980.3 166.0 C 986.8 166.0, 986.8 204.0, 993.2 204.0 C 999.7 204.0, 999.7 200.6, 1006.1 200.6 C 1012.6 200.6, 1012.6 195.1, 1019.0 195.1 C 1025.5 195.1, 1025.5 193.9, 1031.9 193.9 C 1038.4 193.9, 1038.4 204.0, 1044.8 204.0 C 1051.3 204.0, 1051.3 204.0, 1057.7 204.0 C 1064.2 204.0, 1064.2 204.0, 1070.6 204.0 C 1077.1 204.0, 1077.1 204.0, 1083.5 204.0 C 1090.0 204.0, 1090.0 180.5, 1096.4 180.5 C 1102.9 180.5, 1102.9 204.0, 1109.3 204.0 C 1115.8 204.0, 1115.8 204.0, 1122.2 204.0 C 1128.7 204.0, 1128.7 204.0, 1135.1 204.0 C 1141.6 204.0, 1141.6 187.2, 1148.0 187.2 L 1148.0 206.0 L 774.0 206.0 Z" fill="url(#sparkFill)"/>
+    <path d="M 774.0 202.9 C 780.4 202.9, 780.4 200.6, 786.9 200.6 C 793.3 200.6, 793.3 202.9, 799.8 202.9 C 806.2 202.9, 806.2 204.0, 812.7 204.0 C 819.1 204.0, 819.1 196.2, 825.6 196.2 C 832.0 196.2, 832.0 201.8, 838.5 201.8 C 844.9 201.8, 844.9 201.8, 851.4 201.8 C 857.8 201.8, 857.8 200.6, 864.3 200.6 C 870.7 200.6, 870.7 202.9, 877.2 202.9 C 883.6 202.9, 883.6 204.0, 890.1 204.0 C 896.5 204.0, 896.5 204.0, 903.0 204.0 C 909.4 204.0, 909.4 204.0, 915.9 204.0 C 922.3 204.0, 922.3 204.0, 928.8 204.0 C 935.2 204.0, 935.2 204.0, 941.7 204.0 C 948.1 204.0, 948.1 204.0, 954.6 204.0 C 961.0 204.0, 961.0 204.0, 967.4 204.0 C 973.9 204.0, 973.9 166.0, 980.3 166.0 C 986.8 166.0, 986.8 204.0, 993.2 204.0 C 999.7 204.0, 999.7 200.6, 1006.1 200.6 C 1012.6 200.6, 1012.6 195.1, 1019.0 195.1 C 1025.5 195.1, 1025.5 193.9, 1031.9 193.9 C 1038.4 193.9, 1038.4 204.0, 1044.8 204.0 C 1051.3 204.0, 1051.3 204.0, 1057.7 204.0 C 1064.2 204.0, 1064.2 204.0, 1070.6 204.0 C 1077.1 204.0, 1077.1 204.0, 1083.5 204.0 C 1090.0 204.0, 1090.0 180.5, 1096.4 180.5 C 1102.9 180.5, 1102.9 204.0, 1109.3 204.0 C 1115.8 204.0, 1115.8 204.0, 1122.2 204.0 C 1128.7 204.0, 1128.7 204.0, 1135.1 204.0 C 1141.6 204.0, 1141.6 187.2, 1148.0 187.2" fill="none" stroke="url(#sparkStroke)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="1148.0" cy="187.2" r="3.6" fill="#ffd1bd" stroke="#0e1545" stroke-width="1.5"/>
+
+    <!-- Primary Stack Distribution -->
+    <text x="762" y="241" fill="#7d87c2" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="0.9">PRIMARY STACK · OWN REPOS</text>
+    <rect x="762" y="250" width="398" height="10" rx="5" fill="#151d52"/>
+    <g clip-path="url(#barClip)"><rect x="762.0" y="250" width="148.4" height="10" fill="#6366f1"/><rect x="910.4" y="250" width="127.1" height="10" fill="#3b82f6"/><rect x="1037.5" y="250" width="73.2" height="10" fill="#eab308"/><rect x="1110.8" y="250" width="21.8" height="10" fill="#f97316"/><rect x="1132.6" y="250" width="27.4" height="10" fill="#94a3b8"/></g>
+    <circle cx="766" cy="279" r="3.8" fill="#6366f1"/><text x="775" y="283" fill="#b8bfe9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500">TypeScript 37%</text><circle cx="879" cy="279" r="3.8" fill="#3b82f6"/><text x="888" y="283" fill="#b8bfe9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500">Python 32%</text><circle cx="966" cy="279" r="3.8" fill="#eab308"/><text x="975" y="283" fill="#b8bfe9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500">JavaScript 18%</text><circle cx="1079" cy="279" r="3.8" fill="#f97316"/><text x="1088" y="283" fill="#b8bfe9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500">HTML 5%</text>
+  </g>
+  <rect x="1" y="1" width="1198" height="306" rx="18" fill="none" stroke="#242e6e" stroke-width="1.15"/>
+</svg>

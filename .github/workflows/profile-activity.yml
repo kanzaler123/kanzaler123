@@ -1,4 +1,4 @@
-name: Update profile activity
+name: Update profile visuals & activity
 
 on:
   schedule:
@@ -20,16 +20,16 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.x"
-      - name: Update activity feed
+      - name: Generate dynamic profile SVGs and README
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python scripts/update_profile_activity.py
-      - name: Commit updated README
+      - name: Commit updated profile
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          if ! git diff --quiet README.md; then
-            git add README.md
-            git commit -m "Update profile activity"
+          if [ -n "$(git status --porcelain README.md assets)" ]; then
+            git add README.md assets
+            git commit -m "Update profile visuals and activity"
             git push
           fi
