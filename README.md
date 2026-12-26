@@ -27,6 +27,14 @@
   <strong>Make the kernel faster.<br>Make the market harder to fool.<br>Make the workflow safer to change.</strong>
 </p>
 
+### Live activity
+
+<p><sub>Automatically refreshed from public GitHub activity.</sub></p>
+
+<!--START_SECTION:activity-->
+- Initializing live activity feed…
+<!--END_SECTION:activity-->
+
 ### Selected work
 
 <p>
