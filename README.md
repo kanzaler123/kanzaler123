@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://kanzaler123.github.io" title="Open personal portfolio"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kanzaler123/kanzaler123/main/assets/hero-dark.svg?v=aa1b6a5a"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kanzaler123/kanzaler123/main/assets/hero-light.svg?v=057373aa"><img alt="Kanzaler — Make hard systems easier to see" src="https://raw.githubusercontent.com/kanzaler123/kanzaler123/main/assets/hero-light.svg?v=057373aa" width="100%"></picture></a>
+  <a href="https://kanzaler123.github.io" title="Open personal portfolio"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kanzaler123/kanzaler123/main/assets/hero-dark.svg?v=ed08071b"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kanzaler123/kanzaler123/main/assets/hero-light.svg?v=18e36ec2"><img alt="Kanzaler — Make hard systems easier to see" src="https://raw.githubusercontent.com/kanzaler123/kanzaler123/main/assets/hero-light.svg?v=18e36ec2" width="100%"></picture></a>
 </p>
 
 <p align="center">
@@ -27,7 +27,7 @@
 </details>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kanzaler123/kanzaler123/main/assets/dashboard-dark.svg?v=31981c24"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kanzaler123/kanzaler123/main/assets/dashboard-light.svg?v=2e0113a6"><img alt="Live Activity &amp; Realtime Telemetry" src="https://raw.githubusercontent.com/kanzaler123/kanzaler123/main/assets/dashboard-light.svg?v=2e0113a6" width="100%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kanzaler123/kanzaler123/main/assets/dashboard-dark.svg?v=cb8bb129"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kanzaler123/kanzaler123/main/assets/dashboard-light.svg?v=e323dc5a"><img alt="Live Activity &amp; Realtime Telemetry" src="https://raw.githubusercontent.com/kanzaler123/kanzaler123/main/assets/dashboard-light.svg?v=e323dc5a" width="100%"></picture>
 </p>
 
 <details>
