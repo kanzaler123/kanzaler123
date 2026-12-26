@@ -12,26 +12,31 @@ END = "<!--END_SECTION:activity-->"
 
 
 def escape_markdown(value: str) -> str:
+    normalized = " ".join(value.split())
     return (
-        value.replace("\", "\\")
-        .replace("[", "\[")
-        .replace("]", "\]")
-        .replace("(", "\(")
-        .replace(")", "\)")
-        .replace("*", "\*")
-        .replace(chr(96), "\`")
+        normalized.replace("\\", "\\\\")
+        .replace("[", r"\[")
+        .replace("]", r"\]")
+        .replace("(", r"\(")
+        .replace(")", r"\)")
+        .replace("*", r"\*")
+        .replace("`", r"\`")
     )
 
 
 def fetch_events() -> list[dict]:
+    headers = {
+        "Accept": "application/vnd.github+json",
+        "X-GitHub-Api-Version": "2022-11-28",
+        "User-Agent": f"{USERNAME}-profile-activity",
+    }
+    token = os.environ.get("GITHUB_TOKEN")
+    if token:
+        headers["Authorization"] = f"Bearer {token}"
+
     request = urllib.request.Request(
         f"https://api.github.com/users/{USERNAME}/events/public?per_page=30",
-        headers={
-            "Accept": "application/vnd.github+json",
-            "Authorization": f"Bearer {os.environ['GITHUB_TOKEN']}",
-            "X-GitHub-Api-Version": "2022-11-28",
-            "User-Agent": f"{USERNAME}-profile-activity",
-        },
+        headers=headers,
     )
     with urllib.request.urlopen(request, timeout=20) as response:
         return json.load(response)
@@ -40,7 +45,7 @@ def fetch_events() -> list[dict]:
 def format_event(event: dict) -> str | None:
     event_type = event.get("type", "")
     repository = event.get("repo", {}).get("name", "")
-    if not repository:
+    if not repository or repository.lower() == f"{USERNAME}/{USERNAME}".lower():
         return None
 
     repository_url = f"https://github.com/{repository}"
@@ -50,7 +55,11 @@ def format_event(event: dict) -> str | None:
     prefix = f"- **{date}** "
 
     if event_type == "PushEvent":
-        count = len(payload.get("commits") or [])
+        count = (
+            payload.get("size")
+            or payload.get("distinct_size")
+            or len(payload.get("commits") or [])
+        )
         if count:
             noun = "commit" if count == 1 else "commits"
             return f"{prefix}pushed {count} {noun} to [{repository_label}]({repository_url})"
@@ -58,20 +67,22 @@ def format_event(event: dict) -> str | None:
 
     if event_type == "CreateEvent":
         ref_type = payload.get("ref_type", "content")
-        return f"{prefix}created {ref_type} in [{repository_label}]({repository_url})"
+        if ref_type == "repository":
+            return f"{prefix}created repository [{repository_label}]({repository_url})"
+        return f"{prefix}created a {escape_markdown(ref_type)} in [{repository_label}]({repository_url})"
 
     if event_type == "PullRequestEvent":
         pull_request = payload.get("pull_request", {})
         title = escape_markdown(pull_request.get("title", "a pull request"))
         pull_request_url = pull_request.get("html_url", repository_url)
-        action = payload.get("action", "updated")
+        action = escape_markdown(payload.get("action", "updated"))
         return f"{prefix}{action} [{title}]({pull_request_url}) in [{repository_label}]({repository_url})"
 
     if event_type == "IssuesEvent":
         issue = payload.get("issue", {})
         title = escape_markdown(issue.get("title", "an issue"))
         issue_url = issue.get("html_url", repository_url)
-        action = payload.get("action", "updated")
+        action = escape_markdown(payload.get("action", "updated"))
         return f"{prefix}{action} [{title}]({issue_url}) in [{repository_label}]({repository_url})"
 
     if event_type == "IssueCommentEvent":
@@ -89,13 +100,23 @@ def format_event(event: dict) -> str | None:
     if event_type == "WatchEvent":
         return f"{prefix}starred [{repository_label}]({repository_url})"
 
+    if event_type == "ForkEvent":
+        return f"{prefix}forked [{repository_label}]({repository_url})"
+
+    if event_type == "PublicEvent":
+        return f"{prefix}open-sourced [{repository_label}]({repository_url})"
+
     return None
 
 
 def main() -> None:
     readme_path = Path("README.md")
     readme = readme_path.read_text(encoding="utf-8")
-    events = fetch_events()
+    events = sorted(
+        fetch_events(),
+        key=lambda event: event.get("created_at", ""),
+        reverse=True,
+    )
     lines = []
     for event in events:
         line = format_event(event)
