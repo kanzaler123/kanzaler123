@@ -32,7 +32,11 @@
 <p><sub>Automatically refreshed from public GitHub activity.</sub></p>
 
 <!--START_SECTION:activity-->
-- Initializing live activity feed…
+- **2026-12-22** starred [future-agi/omega](https://github.com/future-agi/omega)
+- **2026-12-21** pushed 0 commits to [False-Balance](https://github.com/kanzaler123/False-Balance)
+- **2026-12-21** published [False Balance 1.3 · Can sorting change who gets paid?](https://github.com/kanzaler123/False-Balance/releases/tag/v1.3.0) for [False-Balance](https://github.com/kanzaler123/False-Balance)
+- **2026-12-21** published [False Balance 1.2 · Search and trace payout differences](https://github.com/kanzaler123/False-Balance/releases/tag/v1.2.0) for [False-Balance](https://github.com/kanzaler123/False-Balance)
+- **2026-12-21** published [False Balance 1.1 · Reproducible Endurance build](https://github.com/kanzaler123/False-Balance/releases/tag/v1.1.0) for [False-Balance](https://github.com/kanzaler123/False-Balance)
 <!--END_SECTION:activity-->
 
 ### Selected work
