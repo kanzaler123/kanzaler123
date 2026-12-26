@@ -29,15 +29,7 @@
 
 ### Live activity
 
-<p><sub>Automatically refreshed daily from public GitHub activity and contribution history.</sub></p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kanzaler123/kanzaler123/output/contribution-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kanzaler123/kanzaler123/output/contribution-snake-light.svg">
-    <img alt="Contribution graph animation" src="https://raw.githubusercontent.com/kanzaler123/kanzaler123/output/contribution-snake-light.svg" width="100%">
-  </picture>
-</p>
+<p><sub>Automatically refreshed daily from public GitHub activity.</sub></p>
 
 <!--START_SECTION:activity-->
 - **2026-12-22** starred [future-agi/omega](https://github.com/future-agi/omega)
