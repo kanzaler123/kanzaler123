@@ -485,15 +485,20 @@ def render_terminal_svg(
 """
 
 
-def write_svg(filename: str, content: str) -> str:
+def write_hashed_svg(prefix: str, content: str) -> str:
     ASSETS_DIR.mkdir(parents=True, exist_ok=True)
+    digest = hashlib.sha256(content.encode("utf-8")).hexdigest()[:8]
+    filename = f"{prefix}-{digest}.svg"
+    for old in ASSETS_DIR.glob(f"{prefix}*.svg"):
+        if old.name != filename:
+            old.unlink()
     path = ASSETS_DIR / filename
     path.write_text(content, encoding="utf-8", newline="\n")
-    return hashlib.sha256(content.encode("utf-8")).hexdigest()[:8]
+    return filename
 
 
-def build_readme(term_hash: str, primary_events: list[dict], extra_events: list[dict]) -> str:
-    term_url = f"{CDN_BASE}/terminal.svg?v={term_hash}"
+def build_readme(term_filename: str, primary_events: list[dict], extra_events: list[dict]) -> str:
+    term_url = f"{CDN_BASE}/{term_filename}"
 
     if primary_events:
         primary_md = "\n".join(item["md"] for item in primary_events)
@@ -614,8 +619,8 @@ def main() -> None:
         languages=languages,
         recent_summary=recent_summary,
     )
-    term_hash = write_svg("terminal.svg", term_svg)
-    README_PATH.write_text(build_readme(term_hash, primary_events, extra_events), encoding="utf-8", newline="\n")
+    term_filename = write_hashed_svg("terminal", term_svg)
+    README_PATH.write_text(build_readme(term_filename, primary_events, extra_events), encoding="utf-8", newline="\n")
 
 
 if __name__ == "__main__":
