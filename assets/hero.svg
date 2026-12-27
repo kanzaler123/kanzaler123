@@ -112,7 +112,7 @@
     <!-- High-Contrast Midnight Ink Live Status Pill -->
     <rect x="48" y="30" width="369" height="28" rx="14" fill="#11164f" stroke="#2a337a" stroke-width="1"/>
     <circle class="liveDot" cx="65" cy="44" r="4" fill="#34d399"/>
-    <text x="78" y="48" fill="#eef1ff" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="0.6">LIVE  ·  648 CONTRIBUTIONS (1Y)  ·  111 LAST 30D</text>
+    <text x="78" y="48" fill="#eef1ff" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="0.6">LIVE  ·  649 CONTRIBUTIONS (1Y)  ·  112 LAST 30D</text>
 
     <!-- Top Right Monogram -->
     <text x="1152" y="48" text-anchor="end" fill="#505a8f" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="2.3">KANZALER  ·  SYSTEMS &amp; SIMULATION</text>

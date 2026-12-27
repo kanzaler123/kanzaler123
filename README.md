@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://kanzaler123.github.io" title="Open personal portfolio"><img alt="Kanzaler — Make hard systems easier to see" src="https://cdn.jsdelivr.net/gh/kanzaler123/kanzaler123@main/assets/hero.svg?v=1741b933" width="100%"></a>
+  <a href="https://kanzaler123.github.io" title="Open personal portfolio"><img alt="Kanzaler — Make hard systems easier to see" src="https://cdn.jsdelivr.net/gh/kanzaler123/kanzaler123@main/assets/hero.svg?v=52873d90" width="100%"></a>
 </p>
 
 <p align="center">
@@ -27,7 +27,7 @@
 </details>
 
 <p align="center">
-  <img alt="Live Activity &amp; Realtime Telemetry" src="https://cdn.jsdelivr.net/gh/kanzaler123/kanzaler123@main/assets/dashboard.svg?v=73b4c19b" width="100%">
+  <img alt="Live Activity &amp; Realtime Telemetry" src="https://cdn.jsdelivr.net/gh/kanzaler123/kanzaler123@main/assets/dashboard.svg?v=8f1f6526" width="100%">
 </p>
 
 <details>
