@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://kanzaler123.github.io" title="kanzaler123.github.io">
-    <img src="https://cdn.jsdelivr.net/gh/kanzaler123/kanzaler123@main/assets/terminal-3d802736.svg" alt="kanzaler@github — fastfetch terminal profile" width="100%">
+    <img src="https://cdn.jsdelivr.net/gh/kanzaler123/kanzaler123@main/assets/terminal-9f3dca07.svg" alt="kanzaler@github — fastfetch terminal profile" width="100%">
   </a>
 </p>
 
